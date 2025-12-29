@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Div and Span Layout</title>
+<style>
+body{font-family:Arial;margin:0;background:#f0f8ff;text-align:center;}
+.header,.footer{background:#2196f3;color:white;padding:10px;}
+.nav{background:#1976d2;padding:8px;}
+.nav span{color:white;margin:10px;cursor:pointer;}
+.nav span:hover{text-decoration:underline;}
+.content{display:flex;flex-direction:column;align-items:center;padding:20px;}
+.box{background:white;width:70%;margin:10px;padding:15px;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.2);}
+@media(min-width:700px){.content{flex-direction:row;justify-content:center;}}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h2>Webpage Using Div & Span</h2>
+  <p>By Arth Kumar Das | Rungta International Skills University</p>
+</div>
+
+<div class="nav">
+  <span>Home</span>
+  <span>About</span>
+  <span>Projects</span>
+  <span>Contact</span>
+</div>
+
+<div class="content">
+  <div class="box"> Div is used to divide the page into sections.</div>
+  <div class="box"> Span is used for styling small inline text parts.</div>
+  <div class="box"> CSS gives layout and color to the design.</div>
+</div>
+
+<div class="footer">© 2025 Arth Kumar Das</div>
+
+</body>
+</html>

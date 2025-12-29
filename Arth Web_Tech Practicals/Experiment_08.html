@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Example</title>
+
+    <style>
+        /* Universal Selector - applies to all elements */
+        * {
+            font-family: Arial, sans-serif;
+            margin: 5px;
+            padding: 0;
+        }
+
+        /* Group Selector - same style for multiple elements */
+        h1, h2 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Class Selector - reusable across elements */
+        .highlight {
+            background-color: lightyellow;
+            border-left: 4px solid orange;
+            padding: 8px;
+        }
+
+        /* ID Selector - unique for one element */
+        #main {
+            background-color: #e0f7fa;
+            border: 2px solid teal;
+            padding: 15px;
+            width: 80%;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        /* Descendant Selector - targets element inside another */
+        section p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Selectors Demonstration</h1>
+
+    <div id="main">
+        <h2>1. Universal Selector (*)</h2>
+        <p>The universal selector applies basic styles (like font and margin) to <b>all elements</b> on the page.</p>
+
+        <h2>2. Group Selector (h1, h2)</h2>
+        <p>This allows you to apply the same style to multiple elements at once.</p>
+
+        <h2>3. Class Selector (.highlight)</h2>
+        <p class="highlight">This paragraph uses a <b>class selector</b> for highlighting text with a yellow background and an orange border.</p>
+
+        <h2>4. ID Selector (#main)</h2>
+        <p>The blue box around this section is styled using an <b>ID selector</b> named <code>#main</code>.</p>
+
+        <section>
+            <h2>5. Descendant Selector (section p)</h2>
+            <p>This paragraph is inside a <b>section</b> tag, so it’s styled differently using a <b>descendant selector</b>.</p>
+        </section>
+    </div>
+
+</body>
+</html>

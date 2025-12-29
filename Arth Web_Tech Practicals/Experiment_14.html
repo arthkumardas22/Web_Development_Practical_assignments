@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        input { padding: 8px; margin: 5px 0; width: 250px; }
+        .msg { font-size: 14px; color: red; }
+    </style>
+</head>
+
+<body>
+
+<h2>Form Validation Example</h2>
+
+<form onsubmit="return validateForm()">
+    
+    Name: <br>
+    <input type="text" id="name" oninput="checkName()">
+    <p id="nameMsg" class="msg"></p>
+
+    Email: <br>
+    <input type="text" id="email" oninput="checkEmail()">
+    <p id="emailMsg" class="msg"></p>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+
+<script>
+
+// ---- LIVE VALIDATION USING oninput ----
+
+function checkName() {
+    let name = document.getElementById("name").value;
+    if (name.length < 3) {
+        document.getElementById("nameMsg").innerHTML = "Name must be at least 3 characters.";
+    } else {
+        document.getElementById("nameMsg").innerHTML = "";
+    }
+}
+
+function checkEmail() {
+    let email = document.getElementById("email").value;
+    let pattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+    if (!pattern.test(email)) {
+        document.getElementById("emailMsg").innerHTML = "Invalid email format.";
+    } else {
+        document.getElementById("emailMsg").innerHTML = "";
+    }
+}
+
+
+// ---- FINAL VALIDATION USING onsubmit ----
+
+function validateForm() {
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+
+    if (name.length < 3) {
+        alert("Name must be at least 3 characters.");
+        return false;
+    }
+
+    let pattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+    if (!pattern.test(email)) {
+        alert("Please enter a valid email.");
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+    return true;
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced CSS Example</title>
+    <style>
+        /* Body Styling with Background Image */
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Page Header */
+        header {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 4px solid lightblue;
+        }
+
+        /* Main Container Demonstrating Box Model */
+        .box {
+            background-color: white;
+            width: 70%;
+            margin: 30px auto; /* Centered using margin */
+            padding: 20px; /* Inside space */
+            border: 3px solid #4CAF50; /* Border around content */
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2); /* Shadow effect */
+        }
+
+        /* Heading inside box */
+        h2 {
+            color: #2e7d32;
+            text-align: center;
+        }
+
+        /* Paragraph styling */
+        p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* Footer styling */
+        footer {
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            border-top: 3px solid lightblue;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Advanced CSS Styling Example</h1>
+        <p>Created by Arth Kumar Das | Rungta International Skills University</p>
+    </header>
+
+    <div class="box">
+        <h2>Understanding the CSS Box Model</h2>
+        <p>
+            Every HTML element is a box consisting of four parts — <b>content</b>, <b>padding</b>,
+            <b>border</b>, and <b>margin</b>. The padding creates space inside the element, 
+            the border wraps the content and padding, and the margin adds space outside 
+            the border to separate it from other elements.
+        </p>
+        <p>
+            In this example, the white box has padding inside, a green border, and space 
+            around it created by margins. The entire page has a fixed background image 
+            to demonstrate CSS background properties.
+        </p>
+    </div>
+
+    <footer>
+        <p>2025 Arth Kumar Das | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

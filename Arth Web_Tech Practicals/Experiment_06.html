@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+        p {
+            color: #333;
+            font-size: 16px;
+        }
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Inline CSS -->
+    <h1 style="background-color: lightblue; padding: 10px;">CSS Example Webpage</h1>
+
+    <section>
+        <h2>1. Inline CSS</h2>
+        <p style="color: red;">This paragraph uses <b>inline CSS</b> to make the text red.</p>
+    </section>
+
+    <section>
+        <h2>2. Internal CSS</h2>
+        <p class="highlight">This paragraph is styled with <b>internal CSS</b> using a class selector.</p>
+    </section>
+
+    <section>
+        <h2>3. External CSS</h2>
+        <p>This paragraph will be styled using <b>external CSS</b> from the "style.css" file.</p>
+    </section>
+
+</body>
+</html>
